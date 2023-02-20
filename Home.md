@@ -11,6 +11,9 @@ Dentro de la instancia
 Server con IP estática
 <img width="777" alt="image" src="https://user-images.githubusercontent.com/99829334/220213160-34670b14-034b-4212-ba69-e54e159d6104.png">
 
+Configuración de las reglas
+<img width="637" alt="image" src="https://user-images.githubusercontent.com/99829334/220214007-4df152f8-021d-4a68-acf5-0be65ba37158.png">
+
 StartUp script
 <img width="702" alt="image" src="https://user-images.githubusercontent.com/99829334/220213257-d67e1bf2-7c5e-4a15-b1ef-543758555aae.png">
 
